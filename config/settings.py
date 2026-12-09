@@ -27,7 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['stitch-multi-page-wireframe.onrender.com',
     'localhost',
-    '127.0.0.1']
+    '127.0.0.1's]
 
 
 # Application definition
@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'store',
 ]
 
 MIDDLEWARE = [
