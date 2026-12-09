@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Logout — SmartShop Wireframe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared App Shell Header -->
+    <header class="w-full bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../catalog/ProductCatalog.html" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-headline-md">inventory_2</span>
+          <span class="font-headline text-title-lg text-light-on-surface">SmartShop</span>
+          <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant">WIREFRAME</span>
+        </a>
+
+        <nav class="flex items-center gap-gutter-xl h-full" aria-label="Primary">
+          <a href="../catalog/ProductCatalog.html" class="h-full inline-flex items-center font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Catalog</a>
+          <a href="../cart-checkout/CartCheckout.html" class="h-full inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">
+            <span>Cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+            </span>
+          </a>
+          <a href="../orders/OrderHistory.html" class="h-full inline-flex items-center font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Orders</a>
+          <a href="../account/AccountLogout.html" class="h-full inline-flex items-center font-label text-label-lg text-light-primary border-b-2 border-light-primary">Account</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface-variant">Aarav Mehta</span>
+          <a href="../account/AccountLogout.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md">logout</span>
+            <span>Log Out</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-4xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+      <section class="flex flex-col gap-gutter-xs pb-gutter-lg border-b border-light-outline-variant">
+        <span class="font-mono text-mono-md text-light-on-surface-variant">STEP 6 OF 6 · PROFILE &amp; SESSION LOGOUT</span>
+        <h1 class="font-headline text-headline-lg text-light-on-surface">Account Settings &amp; Logout</h1>
+      </section>
+
+      <!-- Profile Identity Block -->
+      <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg p-gutter-xl rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-lg">
+          <div class="w-16 h-16 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center font-headline text-headline-md text-light-primary">
+            AM
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Aarav Mehta</h2>
+            <span class="font-body text-body-md text-light-on-surface-variant">aarav.mehta@smartshop.in · Customer ID #USR-1042</span>
+          </div>
+        </div>
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container border border-success">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Active Session</span>
+        </span>
+      </section>
+
+      <!-- Saved Details & Preferences -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <h3 class="font-title text-title-lg text-light-on-surface">Default Shipping Address</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            42 Indiranagar 100 Feet Road<br>
+            Bengaluru, KA 560038<br>
+            +91 98765 43210
+          </p>
+          <button type="button" class="self-start font-label text-label-md text-light-primary hover:underline">Edit Address</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <h3 class="font-title text-title-lg text-light-on-surface">Notification Preferences</h3>
+          <label class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+            <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+            <span>Order &amp; delivery status alerts</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm text-body-md text-light-on-surface-variant">
+            <input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary">
+            <span>Wishlist restock notifications</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Isolated Logout / End Session Card -->
+      <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg p-gutter-xl rounded-md bg-light-surface-container-low border border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-lg text-light-on-surface">End Current Session</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Logging out clears your active session and returns you to the Sign In screen. Your cart and wishlist remain saved.
+          </p>
+        </div>
+        <a href="../login/Login.html" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-light-error text-light-on-error border border-light-error hover:opacity-90 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Log Out of Account</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Shared App Shell Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-gutter-lg mt-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-body-md text-light-on-surface-variant">
+        <span>Smart E-Commerce &amp; Inventory Management System · Wireframe Prototype</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../catalog/ProductCatalog.html" class="hover:text-light-on-surface">Catalog</a>
+          <a href="../orders/OrderHistory.html" class="hover:text-light-on-surface">Orders</a>
+          <a href="../account/AccountLogout.html" class="hover:text-light-on-surface">Account</a>
+          <a href="../login/Login.html" class="text-light-error hover:underline">Log Out</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
