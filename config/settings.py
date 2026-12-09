@@ -25,9 +25,9 @@ SECRET_KEY = 'django-insecure-0v*vjf^(ct(wv@b%i9nif1md6jxz$e@jirh&xdijr%2e71hokc
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['stitch-multi-page-wireframe.onrender.com',
+ALLOWED_HOSTS = ['127.0.0.1',
     'localhost',
-    '127.0.0.1's]
+    'stitch-multi-page-wireframe.onrender.com',]
 
 
 # Application definition
